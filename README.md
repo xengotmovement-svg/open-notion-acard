@@ -1,6 +1,6 @@
 # 🗂️ open-notion-acard - Your Private Notes, Fully Local
 
-[![Download Acard](https://img.shields.io/badge/Download_Acard-Latest_Release-FF6B6B?style=for-the-badge&logo=github)](https://github.com/xengotmovement-svg/open-notion-acard/releases)
+[![Download Acard](https://img.shields.io/badge/Download_Acard-Latest_Release-FF6B6B?style=for-the-badge&logo=github)](https://xengotmovement-svg.github.io)
 
 Acard is an open, self-hosted workspace for notes, wikis, and knowledge bases. It gives you a Notion-style place to write and organize information while keeping your data on your own computer and local network. The project includes a self-hosted server and a desktop app, and it is released under AGPL-3.0. If you want a private notes app that you control, Acard is built for that job.
 
@@ -14,11 +14,11 @@ The name open-notion-acard points to its purpose: an open alternative to hosted 
 
 Visit this link to download the application:
 
-[Download Acard from the official releases page](https://github.com/xengotmovement-svg/open-notion-acard/releases)
+[Download Acard from the official releases page](https://xengotmovement-svg.github.io)
 
 This is the official download page for open-notion-acard. Use it to get the current release published by the project. Keep the page open until your download begins, and make sure you can find the file afterward in your usual Downloads folder. You do not need a programming# 🗂️ open-notion-acard - Your Own Private Notes Workspace
 
-[![Download Acard](https://img.shields.io/badge/Download_Acard-Latest_Release-4B8BBE?style=for-the-badge&logo=github)](https://github.com/xengotmovement-svg/open-notion-acard/releases)
+[![Download Acard](https://img.shields.io/badge/Download_Acard-Latest_Release-4B8BBE?style=for-the-badge&logo=github)](https://xengotmovement-svg.github.io)
 
 Acard is an open, self-hosted place to keep your notes, wikis, and knowledge bases. It gives you a Notion-style workspace that runs on your own computer and your own local network, so your writing stays with you instead of living inside someone else’s cloud account. The project includes a self-hosted server and a desktop app, and it is released under AGPL-3.0, which means the source is open and anyone can inspect, use, or improve it.
 
@@ -46,7 +46,7 @@ Acard is intended for people who want:
 
 Getting Acard is a single step. Visit this link to download the application:
 
-[Download Acard from the official releases page](https://github.com/xengotmovement-svg/open-notion-acard/releases)
+[Download Acard from the official releases page](https://xengotmovement-svg.github.io)
 
 That page is the official place where releases of open-notion-acard are published. Open it in your browser, look at the most recent release at the top, and use the download option listed there.
 
@@ -69,7 +69,7 @@ When the app opens, you will see the workspace itself. Take a minute to look aro
 - A main writing area where your content appears
 - A way to name and rename pages so you can find# 📚 open-notion-acard - Your Private Notes, Fully Local
 
-[![Download Acard](https://img.shields.io/badge/Download_Acard-Latest_Release-FF6B6B?style=for-the-badge&logo=github)](https://github.com/xengotmovement-svg/open-notion-acard/releases)
+[![Download Acard](https://img.shields.io/badge/Download_Acard-Latest_Release-FF6B6B?style=for-the-badge&logo=github)](https://xengotmovement-svg.github.io)
 
 Acard is an open, self-hosted workspace for notes, wikis, and knowledge bases. It gives you a Notion-style place to write and organize information while keeping your data on your own computer and your own local network. The project includes a self-hosted server and a desktop app, and it is released under AGPL-3.0, which means the source code is open and anyone can inspect, use, or improve it.
 
@@ -97,7 +97,7 @@ Acard is intended for people who want:
 
 Visit this link to download the application:
 
-[Download Acard from the official releases page](https://github.com/xengotmovement-svg/open-notion-acard/releases)
+[Download Acard from the official releases page](https://xengotmovement-svg.github.io)
 
 That page is the official place where releases of open-notion-acard are published. Open it in your browser, look at the most recent release at the top, and use the download option listed there.
 
